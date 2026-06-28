@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled binaries
+FILE/out/
+
+# glibc-all-in-one large files (it's a separate repo)
+glibc-all-in-one/.git/
+glibc-all-in-one/debs/
+glibc-all-in-one/libs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
